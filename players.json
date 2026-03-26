@@ -1,0 +1,26 @@
+{
+    "joueurs" : [
+        {
+            "prenom": "Ayala",
+            "nom": "Rubén",
+            "date": "8 janvier 1950",
+            "description": "Rubén Hugo Ayala Zanabria, né le 8 janvier 1950 à Santa Fe, est un footballeur et entraîneur argentin. En tant qu'attaquant, Rubén Ayala est international argentin à 25 reprises (1969-1974) pour 11 buts.",
+            "image": "/img/img1.png"
+        },
+        {
+            "prenom": "Jaroslav",
+            "nom": "Pollák",
+            "date": "11 juillet 1947",
+            "description": "Jaroslav Pollák est un footballeur tchécoslovaque et slovaque, né le 11 juillet 1947 à Medzev. En tant que défenseur, il fut international tchécoslovaque à 49 reprises (1968-1976) pour un but. Il participa à la Coupe du monde de football de 1970, au Mexique",
+            "image": "/img/img2.png"
+        },
+        {
+            "prenom": "Andrzej",
+            "nom": "Szarmach",
+            "date": "3 octobre 1950",
+            "description": "Andrzej Szarmach, né le 3 octobre 1950 à Gdańsk, est un footballeur international puis entraîneur polonais. Il évolue au poste d'avant-centre de la fin des années 1960 à la fin des années 1980.",
+            "image": "/img/img3.png"
+        }
+    ]
+}
+ 

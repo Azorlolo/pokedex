@@ -1,0 +1,84 @@
+{
+    "pokemons" : [
+        {
+            "id": "000",
+            "nom": "Victini",
+            "type": "Feu, Psy", 
+            "date": "13/11/2016",
+            "description": "Un Pokémon qui amène la victoire. On dit que les Dresseurs qui le possèdent peuvent gagner n'importe quel combat.",
+            "image": "/img/000-Victini-NB.png"
+        },
+        {
+            "id": "001",
+            "nom": "Vipélierre",
+            "type": "Plante", 
+            "date": "16/08/2016",
+            "description": "Il génère de l’énergie en exposant la feuille sur sa queue au soleil, ce qui le rend plus agile et plus habile dans l’exécution de ses capacités",
+            "image": "/img/001-Vipélierre-NB.png"
+        },
+        {
+            "id": "002",
+            "nom": "Lianaja",
+            "type": "Plante", 
+            "date": "19/08/2016",
+            "description": "Il se faufile dans les hautes herbes au pas de course, en restant près du sol. Il en surgit ensuite pour fouetter cruellement sa cible avec ses lianes.",
+            "image": "/img/002-Lianaja-NB.png"
+        },
+        {
+            "id": "003",
+            "nom": "Majaspic",
+            "type": "Plante", 
+            "date": "05/09/2016",
+            "description": "Il génère de l’énergie à partir de la lumière du soleil, puis il amplifie cette énergie plusieurs dizaines de fois à l’intérieur de son long corps. ",
+            "image": "/img/003-Majaspic-NB.png"
+        },
+        {
+            "id": "004",
+            "nom": "Gruikui",
+            "type": "Feu", 
+            "date": "09/11/2016",
+            "description": "Contrairement à ce que suggère son apparence, il se joue de ses adversaires grâce à son agilité. Il tire des boules de feu par les narines. ",
+            "image": "/img/004-Gruikui-NB.png"
+        },
+        {
+            "id": "005",
+            "nom": "Grotichon",
+            "type": "Feu, Combat", 
+            "date": "26/12/2016",
+            "description": "Il s’enflamme quand le combat commence. La température de son corps monte brusquement et il devient une boule de feu ardente.",
+            "image": "/img/005-Grotichon-NB.png"
+        },
+        {
+            "id": "006",
+            "nom": "Roitiflam",
+            "type": "Feu, Combat", 
+            "date": "14/01/2017",
+            "description": "Ce Pokémon a une barbe de flammes. Il maîtrise des techniques de combat au corps à corps qui allient puissance et vitesse.",
+            "image": "/img/006-Roitiflam-NB.png"
+        },
+        {
+            "id": "007",
+            "nom": "Moustillon",
+            "type": "Eau", 
+            "date": "08/09/2015",
+            "description": "Il manie le « coupillage » sur son ventre comme une petite lame et bloque les attaques avant de répliquer en un éclair en tranchant l’adversaire.",
+            "image": "/img/007-Moustillon-NB.png"
+        },
+        {
+            "id": "008",
+            "nom": "Mateloutre",
+            "type": "Eau", 
+            "date": "31/10/2015",
+            "description": "On raconte que certains arts martiaux à l’épée s’inspirent des mouvements fluides de Mateloutre quand il manie ses deux « coupillages ». ",
+            "image": "/img/008-Mateloutre-NB.png"
+        },
+        {
+            "id": "009",
+            "nom": "Clamiral",
+            "type": "22/01/2016", 
+            "date": "Unys",
+            "description": "Ce virtuose de l’épée peut dégainer les lames placées dans l’armure de ses pattes avant et abattre ses adversaires d’un seul geste.",
+            "image": "/img/009-Clamiral-NB.png"
+        }
+    ]
+}

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<!DOCTYPE equipe>
+
+<equipe>
+  <joueur>
+    <prenom>Lionel</prenom>
+  	<nom>Messi</nom>
+    <date-naissance>24/06/1987</date-naissance>
+    <description>Lorem ipsum</decription>
+    <image>https://upload.wikimedia.org/wikipedia/commons/thumb/c/c1/Lionel_Messi_20180626.jpg/220px-Lionel_Messi_20180626.jpg</image>
+  </joueur>
+
+  <joueur>
+    <prenom>Prenom</prenom>
+  	<nom>Nom</nom>
+    <date-naissance>Date</date-naissance>
+    <description>Biographie</decription>
+    <image>Lien</image>
+  </joueur>
+
+  <joueur>
+    <prenom>Prenom</prenom>
+  	<nom>Nom</nom>
+    <date-naissance>Date</date-naissance>
+    <description>Biographie</decription>
+    <image>Lien</image>
+  </joueur>
+</equipe>

@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Joueurs</title>
+    <link rel="stylesheet" href="index.css">
+    <!--<link rel="stylesheet" href="players.css">-->
+    <link rel="stylesheet" href="pokemons.css">
+</head>
+
+<body>
+    <!--
+    JOUEUR DE FOOT
+
+    <h2>Liste de joueurs</h2>
+    <p>Une liste comme les autres</p>
+    <div id="players"></div>
+    
+    -->
+    <h1>Pokedex régionnal d'Unys</h1>
+    <h2>(Incomplet)</h2>
+    <div id="pokemons"></div>
+</body>
+
+<footer>
+    <script src="/index.js"></script>
+    <script>
+        /*
+        JOUEURS DE FOOT
+
+        // URL du fichier JSON
+        const url = 'players.json';
+        //const url = 'pokemons.json';
+        // Fetch pour charger le JSON
+        fetch(url)
+        // formatage des données JSON
+        .then(response => {
+            if (!response.ok) {
+                throw new Error('Erreur de chargement du JSON : ' + response.status);
+            }
+            return response.json();
+        })
+        // Traitement des données JSON ici
+        .then(data => {
+            data.joueurs.forEach(joueur => {
+                var p = new Player(joueur.nom, joueur.prenom, joueur.date, joueur.description, joueur.image);
+                p.add();
+            });
+        })
+        .catch(error => {
+            console.error('Erreur lors du chargement du JSON :', error);
+        });
+        */
+    </script>
+    <script>
+        // URL du fichier JSON
+        const url2 = 'pokemons.json';
+        // Fetch pour charger le JSON
+        fetch(url2)
+        // formatage des données JSON
+        .then(response => {
+            if (!response.ok) {
+                throw new Error('Erreur de chargement du JSON : ' + response.status);
+            }
+            return response.json();
+        })
+
+        // Traitement des données JSON ici
+        .then(data => {
+            data.pokemons.forEach(pokemon => {
+                var p = new Pokemons(pokemon.id, pokemon.nom, pokemon.type, pokemon.date, pokemon.description, pokemon.image);
+                p.add();
+            });
+        })
+        .catch(error => {
+            console.error('Erreur lors du chargement du JSON :', error);
+        });
+
+    </script>
+</footer>
+</html>

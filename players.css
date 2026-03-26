@@ -1,0 +1,89 @@
+#players {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+    padding: 16px;
+}
+
+.player-card {
+    width: calc(25% - 12px);
+    height: 320px;
+    box-sizing: border-box;
+    perspective: 500px;
+}
+
+.player-card .content {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+    transition: transform 0.5s;
+    transform-style: preserve-3d;
+}
+
+.player-card:hover .content {
+    transform: rotateY(180deg);
+}
+
+.front,
+.back {
+    position: absolute;
+    height: 100%;
+    width: 100%;
+    background: white;
+    border-radius: 5px;
+    backface-visibility: hidden;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 16px;
+    box-sizing: border-box;
+}
+
+.front h2 {
+    font-size: 1.2rem;
+    color: #03446A;
+    margin: 0;
+    text-align: center;
+}
+
+.front img {
+    max-width: 120px;
+    border-radius: 6px;
+}
+
+.back {
+    background: #03446A;
+    color: white;
+    transform: rotateY(180deg);
+}
+
+.back p {
+    font-size: 0.8rem;
+    line-height: 1.5;
+    text-align: center;
+    margin: 0;
+}
+
+.back .birthdate {
+    font-size: 0.85rem;
+    opacity: 0.8;
+}
+
+.player-card button {
+    background: white;
+    color: #03446A;
+    border: none;
+    cursor: pointer;
+    border-radius: 6px;
+    padding: 8px 16px;
+    font-size: 0.85rem;
+    margin-top: 8px;
+    transition: background 0.2s;
+}
+
+.player-card button:hover {
+    background: #e0e0e0;
+}
